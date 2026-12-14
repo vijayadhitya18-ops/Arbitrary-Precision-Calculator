@@ -1,0 +1,5 @@
+# Compiled executable and object files
+apc
+apc.exe
+*.o
+*.out
